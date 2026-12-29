@@ -8,7 +8,9 @@
 <meta name="description" content="COLOR FIT — 개인 학습·시연용 비상업 프로토타입. 상품 사진과 정보의 출처는 각 상품 카드의 판매처와 원본 링크를 확인해줘.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff5a5f'/%3E%3Cstop offset='.35' stop-color='%23ffd32a'/%3E%3Cstop offset='.65' stop-color='%231e90ff'/%3E%3Cstop offset='1' stop-color='%237c3aed'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='22' fill='none' stroke='url(%23g)' stroke-width='11'/%3E%3C/svg%3E">
 <title>COLOR FIT</title>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+KR:wght@300;400;500;600;700&family=Playfair+Display:wght@700;800&display=swap">
 <style>
 :root{
   --bg:#f4f4f1; --surface:#ffffff; --surface2:#ececea; --ink:#141414; --muted:#6d6d68;
@@ -20,7 +22,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo","IBM Plex Sans KR",-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:inherit;text-decoration:none}
@@ -341,7 +343,129 @@ button.barrow:hover{background:var(--surface2)}
 .showbody a{flex:none;font-size:13px;font-weight:800;text-decoration:underline;text-underline-offset:3px;min-height:36px;display:inline-flex;align-items:center}
 @media (max-width:820px){.showgrid{grid-template-columns:minmax(0,1fr)}}
 
+/* vogue korea news */
+.vogue{padding:42px 20px 8px}
+.vogue-rule{border-top:3px solid var(--ink);padding-top:6px}
+.vogue-rule2{border-top:1px solid var(--ink);padding-top:20px}
+.vogue-head{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:22px}
+.vogue-mast{font-family:"Playfair Display",Georgia,serif;font-size:clamp(38px,6vw,62px);font-weight:900;letter-spacing:.06em;line-height:1;margin:0}
+.vogue-mast small{display:block;font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-size:13px;font-weight:700;letter-spacing:0;color:var(--muted);margin-top:10px;line-height:1.6}
+.vogue-more{display:inline-flex;align-items:center;gap:6px;border:1.5px solid var(--ink);background:var(--surface);border-radius:999px;padding:10px 20px;min-height:46px;font-weight:800;font-size:14.5px;white-space:nowrap}
+.vogue-more:hover{background:var(--ink);color:var(--bg)}
+.vogue-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:0 44px;align-items:start}
+.vogue-feat{display:block;border-top:1px solid var(--line);padding:22px 0 24px}
+.vogue-cat{font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.vogue-feat h3{font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-size:clamp(27px,3.6vw,40px);font-weight:900;line-height:1.28;letter-spacing:-.02em;margin:12px 0 14px}
+.vogue-feat p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.7}
+.vogue-date{display:block;margin-top:16px;font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.vogue-feat:hover h3,.vogue-item:hover h3{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+.vogue-shop{display:inline-flex;align-items:center;gap:6px;margin-top:18px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px;min-height:42px;font-size:13.5px;font-weight:800}
+.vogue-shop:hover{border-color:var(--ink)}
+.vogue-list{list-style:none;margin:0;padding:0}
+.vogue-item{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:14px;align-items:start;border-top:1px solid var(--line);padding:17px 0}
+.vogue-item:last-child{border-bottom:1px solid var(--line)}
+.vogue-no{font-family:"Playfair Display",Georgia,serif;font-size:20px;font-weight:800;color:var(--muted);line-height:1.35}
+.vogue-item h3{font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-size:18.5px;font-weight:700;line-height:1.45;letter-spacing:-.015em;margin:5px 0 6px}
+.vogue-item p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.6}
+.vogue-item .vogue-date{margin-top:2px;white-space:nowrap}
+.vogue-extra[hidden]{display:none}
+.vogue-foot{display:flex;justify-content:center;padding:24px 0 4px}
+.vogue-foot button{border:1.5px solid var(--ink);background:var(--surface);border-radius:999px;padding:12px 30px;min-height:50px;font-weight:800;font-size:15px}
+.vogue-foot button:hover{background:var(--ink);color:var(--bg)}
+@media (max-width:820px){.vogue-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){
+  .vogue{padding-left:14px;padding-right:14px}
+  .vogue-item{grid-template-columns:26px minmax(0,1fr)}
+  .vogue-item .vogue-date{grid-column:2;margin-top:7px}
+  .vogue-item h3{font-size:17px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* typography — minimal contemporary: Archivo (Latin/numbers) + IBM Plex Sans KR */
+body{letter-spacing:-.015em;line-height:1.5;font-weight:400}
+h1,.home-hero h1,.pagehead h1{font-weight:600;letter-spacing:-.05em;line-height:.98}
+h1 .thin{font-weight:300}
+.hero p.lead,.home-hero .lead,.pagehead .lead{font-weight:300;letter-spacing:-.01em}
+.hero p.lead b,.home-hero .lead b,.pagehead .lead b{font-weight:600}
+.brandmark{font-weight:700;letter-spacing:.015em;font-size:19px}
+.mainnav button{font-weight:500;font-size:15px;letter-spacing:-.01em}
+.topcount{font-weight:500;letter-spacing:.01em}
+.stat b{font-weight:400;font-size:30px;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.stat span{font-weight:500;letter-spacing:.02em}
+.searchbar input{font-weight:500;letter-spacing:-.02em}
+.searchbar input::placeholder{font-weight:300}
+.searchbar .go{font-weight:600;letter-spacing:-.01em}
+.quick span{font-weight:500}
+.qchip,.fchip,.center-preview .pvchip,.rankchips .fchip{font-weight:500}
+.gbtn{font-weight:600;letter-spacing:-.02em}
+.gbtn small,.catbtn small{font-weight:500}
+.catbtn{font-weight:500;letter-spacing:-.01em}
+.loadmore button,.morebtn,.vogue-more,.vogue-foot button{font-weight:600;letter-spacing:-.01em}
+.panel h2,.tpanel h2{font-weight:600;letter-spacing:-.02em}
+.panel h2 button{font-weight:500}
+.tol label,.color-tools label{font-weight:600}
+.reshead h2{font-weight:600;letter-spacing:-.035em}
+.reshead h2 span{font-weight:400}
+.sortsel{font-weight:500}
+.apill{font-weight:500}
+.badge,.match{font-weight:600;letter-spacing:.01em}
+.brand{font-size:11px;font-weight:600;letter-spacing:.09em}
+.cname{font-weight:400;letter-spacing:-.01em}
+.price{font-weight:600;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.price s{font-weight:300}
+.tag{font-weight:500}
+.buycta{font-weight:600;letter-spacing:-.01em}
+.empty b{font-weight:600;letter-spacing:-.03em}
+.empty button{font-weight:600}
+.how h2{font-weight:600;letter-spacing:-.04em}
+.step .no,.center-row .cno{font-weight:500;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.step h3{font-weight:600;letter-spacing:-.025em}
+.proto-pill{font-weight:500}
+.proto-pill b{font-weight:600}
+.proto-notice h2{font-weight:600}
+.filter-toggle{font-weight:600}
+.filter-toggle span{font-weight:400}
+.section-head h2{font-weight:600;letter-spacing:-.045em}
+.section-head p{font-weight:300}
+.collage figcaption{font-weight:600;letter-spacing:.02em}
+.center-row h3{font-weight:600;letter-spacing:-.045em}
+.center-row p{font-weight:300}
+.center-row .arrow{font-weight:400}
+.cattile .clabel b{font-weight:600;letter-spacing:-.03em}
+.cattile .clabel span{font-weight:500}
+.barrow .blabel{font-weight:500}
+.barrow .bval{font-weight:600}
+.barrow .bval small{font-weight:400}
+.matrix .mhead{font-weight:600;letter-spacing:.04em}
+.matrix .mcat{font-weight:600}
+.matrix button{font-weight:600;font-variant-numeric:tabular-nums}
+.matrix button small{font-weight:400}
+.pchip .pmeta b{font-weight:600;letter-spacing:-.02em}
+.pchip .pmeta span{font-weight:500;letter-spacing:.03em}
+.pchip .pmeta em{font-weight:600;font-variant-numeric:tabular-nums}
+.color-tools .selmeta b{font-weight:600;letter-spacing:-.03em}
+.color-tools .selmeta span{font-weight:500}
+.picked b{font-weight:600}
+.kwchip{font-weight:600;letter-spacing:-.02em}
+.kwchip small{font-weight:600}
+.tag.trendtag{font-weight:600}
+.srcline a{font-weight:500}
+.showoverlay p{font-weight:500}
+.showoverlay .acts a,.showoverlay .acts button{font-weight:600}
+.playbtn .pmeta b{font-weight:600;letter-spacing:-.03em}
+.playbtn .pmeta span{font-weight:500}
+.showbody a{font-weight:600}
+/* vogue: masthead keeps its serif, everything else goes sans */
+.vogue-mast{font-weight:800;letter-spacing:.045em}
+.vogue-mast small{font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-weight:400}
+.vogue-cat{font-size:11px;font-weight:600;letter-spacing:.13em}
+.vogue-feat h3{font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-weight:600;line-height:1.16;letter-spacing:-.045em}
+.vogue-feat p{font-weight:300}
+.vogue-date{font-weight:500;letter-spacing:.02em}
+.vogue-shop{font-weight:600}
+.vogue-no{font-family:"Archivo",sans-serif;font-weight:400;letter-spacing:-.02em}
+.vogue-item h3{font-family:"Archivo","IBM Plex Sans KR",sans-serif;font-weight:600;line-height:1.35;letter-spacing:-.03em}
+.vogue-item p{font-weight:300}
 </style>
 </head>
 <body>
@@ -396,6 +520,64 @@ button.barrow:hover{background:var(--surface2)}
         <span class="arrow" aria-hidden="true">→</span>
       </button>
     </div>
+  </section>
+
+  <section class="wrap section vogue" aria-label="VOGUE KOREA 뉴스">
+    <div class="vogue-rule"><div class="vogue-rule2">
+      <div class="vogue-head">
+        <h2 class="vogue-mast">VOGUE KOREA<small>보그 코리아에서 새로 올라온 기사들이야. 제목을 누르면 원문으로 이동해. · 2026년 12월 30일 기준 최신 기사</small></h2>
+        <a class="vogue-more" href="https://www.vogue.co.kr/" target="_blank" rel="noopener">보그 코리아에서 최신 기사 보기 ↗</a>
+      </div>
+      <div class="vogue-grid">
+        <div>
+          <a class="vogue-feat" href="https://www.vogue.co.kr/2026/12/29/%ec%83%88%ed%95%b4%ec%97%90%eb%8f%84-%ed%97%90%eb%a0%81%ed%95%9c-%ec%b2%ad%eb%b0%94%ec%a7%80%eb%a1%9c-%eb%a9%8b-%eb%82%b4%ec%84%b8%ec%9a%94/" target="_blank" rel="noopener">
+            <span class="vogue-cat">패션 아이템</span>
+            <h3>새해에도 헐렁한 청바지로 멋 내세요</h3>
+            <p>화려해진 데님 속에서도 헐렁한 청바지는 계속돼. 2027 봄/여름 패치워크·DIY·광택·금빛 장식 데님까지, 보그가 짚은 새해 데님 방향이야.</p>
+            <span class="vogue-date">2026.12.29 · VOGUE KOREA 원문 읽기 ↗</span>
+          </a>
+          <button type="button" class="vogue-shop" id="vogueJeansBtn">여기 모인 와이드 데님 상품 보기 →</button>
+        </div>
+        <ol class="vogue-list">
+        <li><a class="vogue-item" href="https://www.vogue.co.kr/2026/12/29/%eb%af%b8%ec%9a%b0%eb%af%b8%ec%9a%b0%ea%b0%80-%ec%97%85%ec%82%ac%ec%9d%b4%ed%81%b4%eb%a7%81%ec%9d%84-%ec%9d%b4%ec%95%bc%ea%b8%b0%ed%95%98%eb%8a%94-%eb%b2%95/" target="_blank" rel="noopener">
+          <span class="vogue-no" aria-hidden="true">01</span>
+          <span><span class="vogue-cat">패션 화보</span><h3>미우미우가 업사이클링을 이야기하는 법</h3><p>랭글러 빈티지 데님에 크리스 크로스 레이싱을 더한 미우미우 업사이클 2027 봄/여름 화보야.</p></span>
+          <span class="vogue-date">2026.12.29</span>
+        </a></li>
+        <li><a class="vogue-item" href="https://www.vogue.co.kr/2026/12/29/2027%eb%85%84-%eb%b3%b4%ea%b7%b8%ea%b0%80-%ec%a3%bc%eb%aa%a9%ed%95%98%eb%8a%94-%ed%8c%a8%ec%85%98-%eb%af%b8%eb%94%94%ec%96%b4-3/" target="_blank" rel="noopener">
+          <span class="vogue-no" aria-hidden="true">02</span>
+          <span><span class="vogue-cat">패션 뉴스</span><h3>2027년, ‘보그’가 주목하는 패션 미디어 3</h3><p>1인 미디어 시대에 보그가 주목하는 패션 크리에이터, 레티켓·아이작 힌딘 밀러·그슈타트 가이를 소개해.</p></span>
+          <span class="vogue-date">2026.12.29</span>
+        </a></li>
+        <li><a class="vogue-item" href="https://www.vogue.co.kr/2026/12/29/%ed%8c%8c%eb%a6%ac-%eb%b0%b1%ed%99%94%ec%a0%90-bhv-%eb%a7%88%eb%a0%88-170%eb%85%84-%ec%97%ad%ec%82%ac-%eb%92%a4%eb%a1%9c%ed%95%98%ea%b3%a0-%ec%93%b8%ec%93%b8%ed%95%9c-%ed%87%b4%ec%9e%a5/" target="_blank" rel="noopener">
+          <span class="vogue-no" aria-hidden="true">03</span>
+          <span><span class="vogue-cat">패션 뉴스</span><h3>파리 백화점 BHV 마레, 170년 역사 뒤로하고 쓸쓸한 퇴장</h3><p>1856년 문을 연 파리 BHV 마레가 재정난과 부동산 문제로 문을 닫는다는 소식이야.</p></span>
+          <span class="vogue-date">2026.12.29</span>
+        </a></li>
+        <li><a class="vogue-item" href="https://www.vogue.co.kr/2026/12/29/%ec%83%88%ed%95%b4-%ec%a0%84%ea%b9%8c%ec%a7%80-%ed%8a%b8%ec%9c%85%ec%8a%a4%eb%a7%88%ec%8a%a4%eb%a5%bc-%eb%b0%80%eb%8f%84-%ec%9e%88%ea%b2%8c-%eb%b3%b4%eb%82%b4%eb%8a%94-%eb%b0%a9/" target="_blank" rel="noopener">
+          <span class="vogue-no" aria-hidden="true">04</span>
+          <span><span class="vogue-cat">라이프</span><h3>새해 전까지 ‘트윅스마스’를 밀도 있게 보내는 방법</h3><p>크리스마스와 새해 전야 사이, 부담 없이 나만의 속도로 보내는 법을 제안해.</p></span>
+          <span class="vogue-date">2026.12.29</span>
+        </a></li>
+        <li><a class="vogue-item vogue-extra" href="https://www.vogue.co.kr/2026/12/29/%ec%b1%85%ec%83%81%ec%9d%84-%eb%91%98%eb%9f%ac%ec%8b%bc-%ed%8c%a8%ec%85%98-%ec%86%8c%eb%8f%99/" target="_blank" rel="noopener" hidden>
+          <span class="vogue-no" aria-hidden="true">05</span>
+          <span><span class="vogue-cat">패션 화보</span><h3>책상을 둘러싼 패션 소동</h3><p>책상을 모티브로 로로피아나 2027 봄/여름 백 컬렉션을 담은 패션 화보야.</p></span>
+          <span class="vogue-date">2026.12.29</span>
+        </a></li>
+        <li><a class="vogue-item vogue-extra" href="https://www.vogue.co.kr/2026/12/28/2026%eb%85%84-%ed%94%84%eb%9f%b0%ed%8a%b8-%eb%a1%9c%ec%97%90%ec%84%9c-%eb%b0%9c%ea%b2%ac%ed%95%9c-%ec%83%88%eb%a1%9c%ec%9a%b4-%ec%96%bc%ea%b5%b4%eb%93%a4/" target="_blank" rel="noopener" hidden>
+          <span class="vogue-no" aria-hidden="true">06</span>
+          <span><span class="vogue-cat">셀러브리티 스타일</span><h3>2026년, 프런트 로에서 발견한 새로운 얼굴들</h3><p>올해 패션쇼 프런트 로에서 포착한, 2027년에 더 주목받을 새로운 얼굴 27명을 정리했어.</p></span>
+          <span class="vogue-date">2026.12.28</span>
+        </a></li>
+        <li><a class="vogue-item vogue-extra" href="https://www.vogue.co.kr/2026/12/28/%ea%b4%91%ec%b1%84%ec%99%80-%ed%96%a5%ea%b8%b0-%ec%82%ac%ec%9d%b4-%ed%81%ac%eb%a6%ac%ec%8a%a4%ec%b1%a4-%eb%94%94%ec%98%ac-%eb%b7%b0%ed%8b%b0%ec%9d%98-2027-%eb%94%94%ec%98%ac-%ec%96%b4/" target="_blank" rel="noopener" hidden>
+          <span class="vogue-no" aria-hidden="true">07</span>
+          <span><span class="vogue-cat">뷰티</span><h3>광채와 향기 사이, 크리스챤 디올 뷰티의 ‘2027 디올 어딕트 컬렉션’</h3><p>디올 어딕트 립 제품과 바닐라 글로우 향수로 완성하는 새해 글로우 리추얼을 소개해.</p></span>
+          <span class="vogue-date">2026.12.28</span>
+        </a></li>
+        </ol>
+      </div>
+      <div class="vogue-foot"><button type="button" id="vogueMoreBtn" aria-expanded="false">뉴스 3개 더 보기</button></div>
+    </div></div>
   </section>
 
   <section class="wrap section" aria-label="지금 트렌드">
@@ -621,7 +803,7 @@ button.barrow:hover{background:var(--surface2)}
   <div class="proto-notice" id="prototypeNotice">
     <h2>비상업 프로토타입 · 출처 안내</h2>
     <p><b>COLOR FIT은 개인 학습과 시연을 위한 비상업 프로토타입이야.</b> 여기서 상품을 직접 팔지 않고, 광고·제휴·판매 수익도 없어. 구매는 각 상품 카드의 원본 링크를 눌러 해당 판매처에서 해줘.</p>
-    <p>상품 사진·상품명·가격·브랜드 표기의 권리는 각 브랜드와 판매 플랫폼에 있어. <b>출처는 상품마다 카드에 표시된 판매처명</b>(무신사·W컨셉·29CM·지그재그·에이블리·SSG·브랜드 공식몰 등)과 그 원본 링크야. 트렌드 키워드는 인스타그램 랭킹과 무신사·지그재그·29CM 거래 데이터, 패션쇼 영상은 각 브랜드·서울패션위크 공식 유튜브 채널을 출처로 해.</p>
+    <p>상품 사진·상품명·가격·브랜드 표기의 권리는 각 브랜드와 판매 플랫폼에 있어. <b>출처는 상품마다 카드에 표시된 판매처명</b>(무신사·W컨셉·29CM·지그재그·에이블리·SSG·브랜드 공식몰 등)과 그 원본 링크야. 트렌드 키워드는 인스타그램 랭킹과 무신사·지그재그·29CM 거래 데이터, 패션쇼 영상은 각 브랜드·서울패션위크 공식 유튜브 채널을 출처로 해. 홈의 VOGUE KOREA 뉴스 제목과 요약은 보그 코리아(vogue.co.kr) 기사를 가리키는 링크이고, 본문과 사진은 원문에서 확인해줘.</p>
     <p>가격과 재고는 수집 시점 기준이라 원본 플랫폼과 달라질 수 있어. 권리자의 삭제 요청이 확인되면 해당 상품과 이미지는 지울게.</p>
   </div>
   상품 5,446개는 2026년 12월 30일 기준으로 플랫폼·브랜드 공식몰 247곳에서 모은 거야. 트렌드 상품 111개는 인스타그램 랭킹과 무신사·지그재그·29CM 거래 데이터에서 확인한 키워드로 골랐어. 상품은 계속 모으는 중이고, 플랫폼 API 연결은 천천히 해결해나갈 예정이야. 가격과 재고는 플랫폼에서 달라질 수 있으니 구매 전에 한 번 확인해줘.<br>
@@ -1403,6 +1585,24 @@ var SHOWS=[
 
 render();
 showView((location.hash||"#home").slice(1), false);
+</script>
+<script>
+(function(){
+  var btn=document.getElementById("vogueMoreBtn");
+  if(btn){
+    btn.addEventListener("click",function(){
+      var extras=document.querySelectorAll(".vogue-extra");
+      var open=btn.getAttribute("aria-expanded")==="true";
+      extras.forEach(function(el){ el.hidden=open; });
+      btn.setAttribute("aria-expanded",String(!open));
+      btn.textContent=open?"뉴스 3개 더 보기":"뉴스 접기";
+    });
+  }
+  var shop=document.getElementById("vogueJeansBtn");
+  if(shop && typeof goSearch==="function"){
+    shop.addEventListener("click",function(){ goSearch({q:"와이드 데님"}); });
+  }
+})();
 </script>
 </body>
 </html>
